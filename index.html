@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRE - SAT EXAM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>PRE - SAT EXAM</h1>
+      <p id="welcomeSmall">Welcome — please login to start</p>
+    </header>
+
+    <div class="main">
+      <aside class="sidebar">
+        <div id="loginPanel">
+          <h3>Login</h3>
+          <input id="nameInput" placeholder="Enter your name">
+          <div style="margin-top:10px">
+            <button class="btn" id="startBtn">Start Exam</button>
+            <button class="btn secondary" id="resetBtn">Reset</button>
+          </div>
+        </div>
+
+        <div id="dashboardPanel" style="display:none">
+          <h3>Dashboard</h3>
+          <div id="subjectsContainer"></div>
+        </div>
+      </aside>
+
+      <section class="content">
+        <div id="homeArea">
+          <h2>Welcome to PRE - SAT EXAM</h2>
+          <p>Sign in and choose a subject. Each subject has two tests: Intermediate and Hard (10 Qs each).</p>
+        </div>
+
+        <div id="quizArea" style="display:none">
+          <div class="quizHeader">
+            <h3 id="quizTitle">Test</h3>
+            <small id="quizSub">Subject • Level</small>
+          </div>
+          <form id="quizForm"></form>
+          <button class="btn" id="submitBtn">Submit Test</button>
+        </div>
+
+        <div id="finalArea" style="display:none">
+          <h2>All Tests Complete</h2>
+          <p>Your score:</p>
+          <div id="finalScore" style="font-size:20px;font-weight:bold"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="pre_sat_exam.js"></script>
+</body>
+</html>
